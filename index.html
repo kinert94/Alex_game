@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Угадай мелодию • Новогодняя игра</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main>
+<header><div class="eyebrow">НОВОГОДНЯЯ ИГРА</div>
+<h1><span>Угадай</span> <em>мелодию</em></h1></header>
+<section id="board" aria-label="Игровое поле"></section>
+<footer>
+<div class="progress">Сыграно <b id="score"></b><div class="line"><i id="fill"></i></div></div>
+<nav><button id="sound" title="Выключить звук"></button><button id="settings" title="Настройки"></button><button id="full" title="На весь экран"></button></nav>
+<button id="mode"></button>
+</footer></main>
+<dialog id="load"><h2>Не удалось загрузить задания</h2>
+<p id="reason"></p>
+<button class="primary" id="retry">Повторить</button></dialog>
+<dialog id="round"><div id="badge"></div><div id="caption"></div><h2 id="prompt"></h2>
+<div id="track"></div><div id="meter"><div id="wave"></div><div id="clock"></div></div>
+<div id="status" role="status"></div><div class="actions"><button id="back"></button><button id="play"></button><button class="primary" id="reveal">Правильный ответ</button></div></dialog>
+<dialog id="prefs"><div class="heading"><h2>Настройки игры</h2><button class="close" title="Закрыть">×</button></div>
+<label>Громкость<input type="range" min="0" max="1" step=".01" id="volume"></label>
+<label>Источник звука<select id="source"><option value="demo">Деморежим</option><option value="auto">Файлы или демозвук</option><option value="live">Только файлы</option></select></label>
+<input type="file" id="tracks" multiple accept=".mp3,.m4a,audio/mpeg,audio/mp4" hidden>
+<button id="pickTracks">Подключить треки</button>
+<p id="tracksInfo">Выберите все MP3 и M4A сразу. Файлы останутся на устройстве до перезагрузки страницы.</p>
+<p id="localHint">Для каждого задания положите один файл MP3 или M4A в <b>music/</b>. Имя файла и обе точки старта в секундах задаются в <b>music/game.json</b>.</p>
+<label>Резервная категория<select id="reserve"><option value="-1">Нет · 36 заданий</option></select></label>
+<p>Резервная строка скрывается с поля. Сыгранные задания сохраняются.</p>
+<button id="check">Проверить аудио</button> <button id="reset">Новая игра</button><div id="report" role="status"></div></dialog>
+<dialog id="confirm"><h2>Начать новую игру?</h2><p>Все сыгранные задания снова станут доступны.</p><div class="actions"><button id="no">Отмена</button><button id="yes" class="primary">Начать</button></div></dialog>
+<dialog id="finish"><div class="eyebrow">ФИНАЛ</div><h2>Все задания сыграны!</h2><p>Пора подвести итоги и поздравить победителей.</p><div class="actions"><button class="close">На поле</button><button class="primary" id="again">Новая игра</button></div></dialog>
+<script src="art.js"></script><script src="app.js"></script>
+</body></html>

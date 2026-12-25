@@ -1,0 +1,326 @@
+{
+  "1_100": {
+    "file": "by_indiya_i_xcho_i_mot-shade.mp3",
+    "questionStart": 40,
+    "answerStart": 0,
+    "duration": 12,
+    "track": "МОТ — Шадэ",
+    "question": "Как называется песня?",
+    "answer": "Шадэ"
+  },
+  "1_200": {
+    "file": "zivert-gaz.mp3",
+    "questionStart": 0,
+    "answerStart": 32,
+    "duration": 12,
+    "track": "Zivert — GAZ",
+    "question": "Кто поёт?",
+    "answer": "Zivert"
+  },
+  "1_300": {
+    "file": "Shakira Dai Dai Ft Burna Boy.mp3",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Shakira — Dai Dai",
+    "question": "Назовите певицу",
+    "answer": "Шакира"
+  },
+  "1_400": {
+    "file": "VILLIAN & Madk1d - Династия.mp3",
+    "questionStart": 0,
+    "answerStart": 16,
+    "duration": 12,
+    "track": "VILLIAN и madk1d — Династия",
+    "question": "Назовите одного из исполнителей",
+    "answer": "VILLIAN или madk1d"
+  },
+  "1_500": {
+    "file": "Justice Flower In A Hurricane [From Gtavi] (Feat. King Gizzard.mp3",
+    "questionStart": 35,
+    "answerStart": 64,
+    "duration": 12,
+    "track": "Flower in a Hurricane",
+    "question": "Из какой игры песня?",
+    "answer": "GTA VI"
+  },
+  "1_600": {
+    "file": "Анна Немченко - Ретровейв.mp3",
+    "questionStart": 5,
+    "answerStart": 31,
+    "duration": 12,
+    "track": "Анна Немченко — Ретрорейв",
+    "question": "Назовите певицу",
+    "answer": "Анна Немченко"
+  },
+  "2_100": {
+    "file": "barbara-streisand-barbara-streisand-duck-sauce-12.mp3",
+    "questionStart": 47,
+    "answerStart": 60,
+    "duration": 12,
+    "track": "Duck Sauce — Barbra Streisand",
+    "question": "Как называется песня?",
+    "answer": "Barbra Streisand"
+  },
+  "2_200": {
+    "file": "Backsreet_boys_-_I_want_it_that_way_(mp3.pm).mp3",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Backstreet Boys — I Want It That Way",
+    "question": "Назовите группу",
+    "answer": "Backstreet Boys"
+  },
+  "2_300": {
+    "file": "2Pac Changes (Feat. Talent).mp3",
+    "questionStart": 20,
+    "answerStart": 58,
+    "duration": 12,
+    "track": "2Pac — Changes",
+    "question": "Как называется песня?",
+    "answer": "Changes"
+  },
+  "2_400": {
+    "file": "Кино Спокойная Ночь.mp3",
+    "questionStart": 10,
+    "answerStart": 85,
+    "duration": 12,
+    "track": "Кино — Спокойная ночь",
+    "question": "Как называется песня?",
+    "answer": "Спокойная ночь"
+  },
+  "2_500": {
+    "file": "Александр Барыкин Букет.mp3",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Александр Барыкин — Букет",
+    "question": "Кто поёт?",
+    "answer": "Александр Барыкин"
+  },
+  "2_600": {
+    "file": "Группа Секрет Алиса.mp3",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Секрет — Алиса",
+    "question": "Назовите исполнителя?",
+    "answer": "Секрет"
+  },
+  "3_100": {
+    "file": "Mia Boyka Экспонат.mp3",
+    "questionStart": 0,
+    "answerStart": 17,
+    "duration": 12,
+    "track": "Миа Бойка — Экспонат",
+    "question": "Как называется песня?",
+    "answer": "Экспонат"
+  },
+  "3_200": {
+    "file": "Жуки Йогурты.mp3",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Жуки — Йогурты",
+    "question": "Назовите группу",
+    "answer": "Жуки"
+  },
+  "3_300": {
+    "file": "Воровайки Не Воровка, Не Шалава.mp3",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Воровайки — Ни воровка, ни шалава",
+    "question": "Назовите группу",
+    "answer": "Воровайки"
+  },
+  "3_400": {
+    "file": "Богдан Титомир Будут Наказаны.mp3",
+    "questionStart": 37,
+    "answerStart": 65,
+    "duration": 15,
+    "track": "Богдан Титомир — Будут наказаны",
+    "question": "Назовите всех исполнителей",
+    "answer": "Богдан Титомир, Тимати, Джиган (который качается) "
+  },
+  "3_500": {
+    "file": "Big_Russian_Boss_-_Suchka-Lyudoedka_Bass.prod.by_Nester_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 71,
+    "duration": 15,
+    "track": "Big Russian Boss — Сучка-людоедка",
+    "question": "Кто исполняет?",
+    "answer": "Big Russian Boss"
+  },
+  "3_600": {
+    "file": "PM_-_Lyubimaya_Pesnya_Tvoej_Sestry_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Пошлая Молли — Любимая песня твоей сестры",
+    "question": "Как называется песня?",
+    "answer": "Любимая песня твоей сестры"
+  },
+  "4_100": {
+    "file": "Lady_Gaga_Bradley_Cooper_-_Shallow_(SkySound7.com).m4a",
+    "questionStart": 15,
+    "answerStart": 105,
+    "duration": 15,
+    "track": "Lady Gaga и Bradley Cooper — Shallow",
+    "question": "Из какого фильма песня?",
+    "answer": "Звезда родилась"
+  },
+  "4_200": {
+    "file": "Iz_k_f_CHarodei_-_Tri_belyh_konya_(SkySound7.com).m4a",
+    "questionStart": 5,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Три белых коня",
+    "question": "Из какого фильма песня?",
+    "answer": "Чародеи"
+  },
+  "4_300": {
+    "file": "Roy_Orbison_-_Oh_Pretty_Woman_iz_filma_Krasotka_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Roy Orbison — Oh, Pretty Woman",
+    "question": "Из какого фильма песня?",
+    "answer": "Красотка"
+  },
+  "4_400": {
+    "file": "Counting_Crows_-_Accidentally_in_Love_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Counting Crows — Accidentally in Love",
+    "question": "Из какого фильма песня?",
+    "answer": "Шрек 2"
+  },
+  "4_500": {
+    "file": "Don_Toliver_feat._Doja_Cat_-_lose_my_mind_from_the_F1_movie_(SkySound7.com).m4a",
+    "questionStart": 55,
+    "answerStart": 55,
+    "duration": 12,
+    "track": "Don Toliver и Doja Cat — Lose My Mind",
+    "question": "Из какого фильма песня?",
+    "answer": "Формула-1 / F1"
+  },
+  "4_600": {
+    "file": "Madonna_-_Die_Another_Day_(SkySound7.com).m4a",
+    "questionStart": 50,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Madonna — Die Another Day",
+    "question": "Из какого фильма песня?",
+    "answer": "Умри, но не сейчас"
+  },
+  "5_100": {
+    "file": "Verka_Serdyuchka_-_Novogodnyaya_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Верка Сердючка — Новогодняя",
+    "question": "Назовите исполнительницу",
+    "answer": "Верка Сердючка"
+  },
+  "5_200": {
+    "file": "ABBA_-_Happy_New_Year_(SkySound7.com).m4a",
+    "questionStart": 2,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "ABBA — Happy New Year",
+    "question": "Назовите группу",
+    "answer": "ABBA - А РЕМИКС - ТО ВЫ НЕ ОЖИДАЛИ ( и мы тоже =)"
+  },
+  "5_300": {
+    "file": "Steklovata_-_Novyj_god_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 60,
+    "duration": 12,
+    "track": "Стекловата — Новый год",
+    "question": "Назовите группу",
+    "answer": "Стекловата"
+  },
+  "5_400": {
+    "file": "Wham_-_Last_Christmas_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Wham! — Last Christmas",
+    "question": "Назовите солиста",
+    "answer": "Джордж Майкл"
+  },
+  "5_500": {
+    "file": "Сектор Газа - Ночь перед Рождеством.mp3",
+    "questionStart": 159,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Сектор Газа — Ночь перед Рождеством",
+    "question": "Назовите название песни ( А НЕ НАЗВАНИЕ ГРУППЫ АлО )",
+    "answer": "Сектор Газа"
+  },
+  "5_600": {
+    "file": "Queen_-_Thank_God_It_s_Christmas_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Queen — Thank God It’s Christmas",
+    "question": "Как называется песня?",
+    "answer": "Thank God It’s Christmas"
+  },
+  "6_100": {
+    "file": "CHebanov_-_Noch_(SkySound7.com).m4a",
+    "questionStart": 0,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "CHEBANOV — Ночь",
+    "question": "Кто исполнил оригинал?",
+    "answer": "Андрей Губин"
+  },
+  "6_200": {
+    "file": "Vanilla_Sky_-_Umbrella_Rihanna_Cover_(SkySound7.com).m4a",
+    "questionStart": 10,
+    "answerStart": 45,
+    "duration": 12,
+    "track": "Vanilla Sky — Umbrella",
+    "question": "Кто исполнил оригинал?",
+    "answer": "Rihanna"
+  },
+  "6_300": {
+    "file": "Basta_-_Na_zare_(SkySound7.com).m4a",
+    "questionStart": 18,
+    "answerStart": 80,
+    "duration": 12,
+    "track": "Баста — На заре",
+    "question": "Кто исполнил оригинал?",
+    "answer": "Альянс"
+  },
+  "6_400": {
+    "file": "Liona_-_Lyubov_Pohozha_Na_Son_Alla_Puga_(SkySound7.com).m4a",
+    "questionStart": 2,
+    "answerStart": 58,
+    "duration": 12,
+    "track": "LIONA — Любовь, похожая на сон",
+    "question": "Кто исполнил оригинал?",
+    "answer": "Алла Пугачёва"
+  },
+  "6_500": {
+    "file": "Anton_Belyaev_-_Letet_(SkySound7.com).m4a",
+    "questionStart": 23,
+    "answerStart": 75,
+    "duration": 15,
+    "track": "Антон Беляев — Лететь",
+    "question": "Кто исполнил оригинал?",
+    "answer": "А-Мега"
+  },
+  "6_600": {
+    "file": "Richard_Cheese_-_Creep_(SkySound7.com).mp3",
+    "questionStart": 9,
+    "answerStart": 50,
+    "duration": 12,
+    "track": "Richard Cheese — Creep",
+    "question": "Кто исполнил оригинал?",
+    "answer": "Radiohead"
+  }
+}

@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.zip
+*.pdf
+*.docx
+*.png
+music/*
+!music/game.json
+*.mp3
+*.m4a
+.env*
